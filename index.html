@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fresh Homemade Pasta | Local, Handcrafted</title>
+  <meta name="description" content="Fresh, handcrafted pasta made locally. Order tagliatelle, spaghetti, and ravioli. Delivered fresh." />
+  <link rel="preload" href="assets/img/hero.svg" ass/css/styles.css
+  <style>
+    /* Inline minimal focus style for accessibility */
+    .user-is-tabbing :focus { outline: 3px solid var(--accent); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav" role="navigation" aria-label="Primary">
+      #home
+        assets/img/logo.svg
+        <span>Homemade Pasta Co.</span>
+      </a>
+      <nav>
+        #productsProducts</a>
+        #aboutAbout</a>
+        #contactContact</a>
+      </nav>
+      #products🛒 Shop</a>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero" aria-label="Intro">
+      <div>
+        <h1>Fresh, hand‑rolled pasta — delivered</h1>
+        <p>Made with British free‑range eggs and top‑grade flour. Small batches for maximum freshness.</p>
+        <div class="badges" aria-label="Highlights">
+          <span class="badge">Local & seasonal</span>
+          <span class="badge">No additives</span>
+          <span class="badge">Made to order</span>
+        </div>
+        <p style="margin-top:16px">
+          <productsBrowse pasta</a>
+          <a class="btn secondary/a>
+        </p>
+      </div>
+      assets/img/hero.svg
+    </section>
+
+    <section id="products" class="section" aria-labelledby="products-title">
+      <h2 id="products-title">Our pasta</h2>
+      <div class="grid">
+        <article class="card" aria-label="Tagliatelle">
+          assets/img/product-tagliatelle.svg
+          <div class="content">
+            <h3>Tagliatelle</h3>
+            <p>Classic ribbons, perfect with ragù or butter & sage.</p>
+            <p class="price">£5.50 / 250g</p>
+            <div class="qty">
+              <label for="qty-tagliatelle">Qty</label>
+              <input id="qty-tagliatelle" type="number" min="0" step="1" value="0" oninput="setQty('tagliatelle', this.value)" aria-label="Tagliatelle quantity" />
+            </div>
+          </div>
+        </article>
+
+        <article class="card" aria-label="Spaghetti">
+          <img src="assets/img/product-tagvg
+          <div class="content">
+            <h3>Spaghetti</h3>
+            <p>Thin strands for cacio e pepe or tomato basil.</p>
+            <p class="price">£5.00 / 250g</p>
+            <div class="qty">
+              <label for="qty-spaghetti">Qty</label>
+              <input id="qty-spaghetti" type="number" min="0" step="1" value="0" oninput="setQty('spaghetti', this.value)" aria-label="Spaghetti quantity" />
+            </div>
+          </div>
+        </article>
+
+        <article class="card" aria-label="Ravioli">
+          assets/img/product-tagliatelle.svg
+          <div class="content">
+            <h3>Ravioli</h3>
+            <p>Stuffed pillows (ricotta + spinach) — gentle boil.</p>
+            <p class="price">£7.00 / 250g</p>
+            <div class="qty">
+              <label for="qty-ravioli">Qty</label>
+              <input id="qty-ravioli" type="number" min="0" step="1" value="0" oninput="setQty('ravioli', this.value)" aria-label="Ravioli quantity" />
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title">About us</h2>
+      <div class="about">
+        <p>We are a small London kitchen making pasta fresh every morning. Eggs from local farms, flour from UK mills, and a lot of care. Orders placed by 12:00 are delivered next day.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      https://formspree.io/f/your-form-id
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px" />
+          </div>
+        </div>
+        <div style="margin-top:12px">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px"></textarea>
+        </div>
+        <button class="btn" type="submit" style="margin-top:12px">Send</button>
+      </form>
+      <p style="margin-top:8px">Prefer phone? Call tel:+447000000000+44 7000 000000</a>.</p>
+    </section>
+  </main>
+
+  <div class="cart-bar" role="region" aria-label="Cart summary">
+    <div class="container inner">
+      <div>Items: <strong id="cart-count">0</strong> · Total: £<strong id="cart-total">0.00</strong></div>
+      <button id="checkout-btn" class="btn" onclick="openCheckout()" disabled>Checkout (Email)</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <small>© <span id="year"></span> Homemade Pasta Co. · Fresh pasta since 2025 · London</small>
+    </div>
+  </footer>
+
+  assets/js/script.js</script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
